@@ -25,7 +25,7 @@ Uso meus repositórios para consolidar o que venho aprendendo com **HTML, CSS, J
 </p>
 
 <p>
-  <strong>Ambiente de desenvolvimento</strong> — Arch Linux e Windows, ambos usando VS Code<br>
+  <strong>Ambiente de desenvolvimento</strong><br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/archlinux/archlinux-original.svg" width="34" height="34" alt="Arch Linux" title="Arch Linux">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/windows11/windows11-original.svg" width="34" height="34" alt="Windows" title="Windows">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" width="34" height="34" alt="VS Code" title="VS Code">
