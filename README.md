@@ -6,7 +6,7 @@ Este perfil reúne meus projetos pessoais e ferramentas que construo para o dia 
 
 ## Sobre mim
 
-Sou estudante de tecnologia com interesse em desenvolvimento web, banco de dados e sistemas. Gosto de explorar como softwares e dispositivos funcionam por baixo dos panos e transformar ideias práticas em projetos reais no Linux e no Windows.
+Sou estudante de tecnologia com interesse em desenvolvimento web, banco de dados e sistemas. Gosto de explorar como softwares e dispositivos funcionam por baixo dos panos e transformar ideias práticas em projetos reais no Arch Linux e no Windows.
 
 Uso meus repositórios para consolidar o que venho aprendendo com **HTML, CSS, JavaScript e SQL**, além de criar utilitários desktop multiplataforma.
 
@@ -25,15 +25,18 @@ Uso meus repositórios para consolidar o que venho aprendendo com **HTML, CSS, J
 </p>
 
 <p>
-  <strong>Ambiente de desenvolvimento e versionamento</strong><br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linux/linux-original.svg" width="34" height="34" alt="Linux">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/archlinux/archlinux-original.svg" width="34" height="34" alt="Arch Linux">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/windows11/windows11-original.svg" width="34" height="34" alt="Windows">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" width="34" height="34" alt="VS Code">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="34" height="34" alt="Git">
+  <strong>Ambiente de desenvolvimento</strong> — Arch Linux e Windows, ambos usando VS Code<br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/archlinux/archlinux-original.svg" width="34" height="34" alt="Arch Linux" title="Arch Linux">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/windows11/windows11-original.svg" width="34" height="34" alt="Windows" title="Windows">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" width="34" height="34" alt="VS Code" title="VS Code">
+</p>
+
+<p>
+  <strong>Versionamento</strong><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="34" height="34" alt="Git" title="Git">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.githubassets.com/favicons/favicon-dark.svg">
-    <img src="https://github.githubassets.com/favicons/favicon.svg" width="34" height="34" alt="GitHub">
+    <img src="https://github.githubassets.com/favicons/favicon.svg" width="34" height="34" alt="GitHub" title="GitHub">
   </picture>
 </p>
 
